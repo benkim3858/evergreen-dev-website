@@ -187,7 +187,7 @@ export default defineNuxtConfig({
                 },
                 "sameAs": [
                   "https://github.com/benkim3858",
-                  "https://www.linkedin.com/in/ben-kim-87a5a0219"
+                  "https://www.linkedin.com/in/benkim-eveg"
                 ]
               },
               {
@@ -216,7 +216,7 @@ export default defineNuxtConfig({
                   "Blockchain Data Indexing", "Open Market API Integration"
                 ],
                 "sameAs": [
-                  "https://www.linkedin.com/in/ben-kim-87a5a0219",
+                  "https://www.linkedin.com/in/benkim-eveg",
                   "https://github.com/benkim3858"
                 ]
               }

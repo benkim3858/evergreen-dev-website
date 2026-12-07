@@ -13,7 +13,7 @@
   <a href="https://evegdev.com">🌐 Website</a> &nbsp;·&nbsp;
   <a href="https://portfolio.evegdev.com">🚀 Live Demos</a> &nbsp;·&nbsp;
   <a href="mailto:ben@evegdev.com">📧 Contact</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/ben-kim-87a5a0219">💼 LinkedIn</a>
+  <a href="https://www.linkedin.com/in/benkim-eveg">💼 LinkedIn</a>
 </p>
 
 <br/>
@@ -78,7 +78,7 @@
 | 🌐 Website | [evegdev.com](https://evegdev.com) |
 | 🚀 Live Demos | [portfolio.evegdev.com](https://portfolio.evegdev.com) |
 | 📧 Email | [ben@evegdev.com](mailto:ben@evegdev.com) |
-| 💼 LinkedIn | [Ben Kim](https://www.linkedin.com/in/ben-kim-87a5a0219) |
+| 💼 LinkedIn | [Ben Kim](https://www.linkedin.com/in/benkim-eveg) |
 | 📍 Location | 부산 수영구 수영로 383번길 66 2층 202호 |
 
 <br/>

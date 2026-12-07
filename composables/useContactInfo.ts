@@ -4,7 +4,7 @@ export const useContactInfo = () => {
 
   const contacts = reactive({
     email: 'hello@evegdev.com',
-    linkedin: 'https://www.linkedin.com/in/ben-kim-87a5a0219',
+    linkedin: 'https://www.linkedin.com/in/benkim-eveg',
     github: 'https://github.com/evegdev',
     location: computed(() => t('contact.location')),
     calendlyUrl: config.public.calendlyUrl || 'https://calendly.com/evergreen-dev/30min'

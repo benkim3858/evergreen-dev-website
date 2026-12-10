@@ -327,7 +327,7 @@
                 :aria-label="link.name"
                 class="social-link"
               >
-                <Icon :name="link.icon" />
+                <img :src="link.logo" alt="" :width="link.width" :height="link.height" class="social-logo" loading="lazy" decoding="async" />
               </a>
             </div>
 
@@ -340,6 +340,8 @@
         </div>
       </div>
     </section>
+
+    <SiteFooter />
   </main>
 </template>
 
@@ -2236,5 +2238,12 @@ onUnmounted(() => {
     animation: none;
     background: linear-gradient(120deg, #64ffda, #4af3ff, #a78bfa);
   }
+}
+
+/* Official X / LinkedIn marks: keep aspect ratio, no recolouring, clear space comes from the 45px tile */
+.social-logo {
+  display: block;
+  height: 20px;
+  width: auto;
 }
 </style>

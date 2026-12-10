@@ -57,10 +57,11 @@
                 :href="link.url"
                 target="_blank"
                 rel="noopener noreferrer"
+                :aria-label="link.name"
                 class="social-link"
                 :title="link.name"
               >
-                <Icon :name="link.icon" />
+                <img :src="link.logo" alt="" :width="link.width" :height="link.height" class="social-logo" loading="lazy" decoding="async" />
               </a>
             </div>
           </div>
@@ -652,6 +653,13 @@ const openChannelTalk = () => {
   .submit-btn {
     width: 100%;
   }
+}
+
+/* Official X / LinkedIn marks: keep aspect ratio, no recolouring, clear space comes from the 45px tile */
+.social-logo {
+  display: block;
+  height: 20px;
+  width: auto;
 }
 </style>
 ```

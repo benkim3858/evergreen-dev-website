@@ -187,7 +187,8 @@ export default defineNuxtConfig({
                 },
                 "sameAs": [
                   "https://github.com/benkim3858",
-                  "https://www.linkedin.com/in/benkim-eveg"
+                  "https://www.linkedin.com/in/benkim-eveg",
+                  "https://x.com/benkim_eveg"
                 ]
               },
               {
@@ -217,7 +218,8 @@ export default defineNuxtConfig({
                 ],
                 "sameAs": [
                   "https://www.linkedin.com/in/benkim-eveg",
-                  "https://github.com/benkim3858"
+                  "https://github.com/benkim3858",
+                  "https://x.com/benkim_eveg"
                 ]
               }
             ]

@@ -53,6 +53,8 @@
       </button>
     </nav>
     <slot />
+    <!-- Home scrolls inside its own container, so pages/index.vue renders SiteFooter itself -->
+    <SiteFooter v-if="!isHomePage" />
   </div>
 </template>
 
@@ -95,6 +97,9 @@ const isExactHome = computed(() => {
   const path = route.path;
   return path === '/' || path === '/ko' || path === '/ko/';
 });
+
+// Home in either locale (ko is the unprefixed default, en lives under /en)
+const isHomePage = computed(() => ['/', '/ko', '/ko/', '/en', '/en/'].includes(route.path));
 
 const isProjectsSection = computed(() => {
   const path = route.path;

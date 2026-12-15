@@ -22,6 +22,13 @@
 
         <div class="insight-body" v-html="post.html"></div>
 
+        <!-- 본문을 읽은 자리에서 바로 견적 문의 폼(/contact 의 #quote)으로 간다 -->
+        <aside class="insight-cta" aria-labelledby="insight-cta-title">
+          <p id="insight-cta-title" class="insight-cta-title">{{ $t('insights.ctaQuoteTitle') }}</p>
+          <p class="insight-cta-text">{{ $t('insights.ctaQuoteText') }}</p>
+          <NuxtLink :to="localePath('/contact') + '#quote'" class="btn btn-primary">{{ $t('insights.ctaQuoteButton') }}</NuxtLink>
+        </aside>
+
         <!-- 화면의 FAQ 와 FAQPage JSON-LD 는 같은 post.faq 에서 만든다 (글자까지 같아야 한다) -->
         <section v-if="post.faq.length" class="insight-faq" aria-labelledby="insight-faq-title">
           <h2 id="insight-faq-title">{{ $t('insights.faqTitle') }}</h2>
@@ -222,6 +229,27 @@ useHead(() => ({
   margin: 0;
   font-size: 0.82rem;
   opacity: 0.6;
+}
+
+/* 견적 문의 안내 — 본문 끝에서 문의 폼으로 이어 준다 */
+.insight-cta {
+  margin: 3rem 0 0;
+  padding: 1.4rem 1.5rem;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  border-left: 3px solid var(--accent-color);
+  border-radius: 8px;
+  background: rgba(128, 128, 128, 0.06);
+}
+
+.insight-cta-title {
+  margin: 0 0 0.4rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.insight-cta-text {
+  margin: 0 0 1rem;
+  line-height: 1.8;
 }
 
 /* FAQ·출처 — 본문 h2 와 같은 위계를 쓴다 */

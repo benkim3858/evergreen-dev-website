@@ -37,7 +37,7 @@
       },
       {
         "q": "How can I get a consultation?",
-        "a": "You can reach us via the website inquiry form, email (ben{'@'}evegdev.com), Channel Talk live chat, or a scheduled video meeting. Tell us your requirements and we'll share a tailored quote and timeline."
+        "a": "You can reach us via the website quote form, email (hello{'@'}evegdev.com), or a scheduled video meeting. Tell us your requirements and we'll share a tailored quote and timeline."
       }
     ]
   },
@@ -705,7 +705,7 @@
     },
     "contact": {
       "title": "Contact {'|'} Evergreen Dev - Project Inquiry",
-      "description": "Reach out for web/app development projects, technical consulting, or collaboration proposals. Get in touch via Channel Talk, email, or video call."
+      "description": "Reach out for web/app development projects, technical consulting, or collaboration proposals. Get in touch via the quote form, email, or video call."
     },
     "insights": {
       "title": "Insights {'|'} Evergreen Dev",
@@ -849,6 +849,9 @@
     "lastUpdated": "Last updated",
     "backToList": "Back to list",
     "ctaContact": "Start a project",
+    "ctaQuoteTitle": "Want a quote?",
+    "ctaQuoteText": "Tell us about the service you want to build and we will reply with a quote and a timeline.",
+    "ctaQuoteButton": "Request a quote",
     "answerLabel": "Short answer",
     "asOf": "As of",
     "faqTitle": "FAQ",

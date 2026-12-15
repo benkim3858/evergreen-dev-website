@@ -68,7 +68,9 @@
         </div>
 
         <!-- 견적 문의 폼 (components/QuoteForm.vue) -->
-        <QuoteForm />
+        <div id="quote" class="quote-anchor">
+          <QuoteForm />
+        </div>
       </div>
     </div>
   </section>
@@ -106,6 +108,10 @@ const openChannelTalk = () => {
 </script>
 
 <style scoped>
+.quote-anchor {
+  scroll-margin-top: 6rem;
+}
+
 .section {
   padding: 8rem 0;
   position: relative;
